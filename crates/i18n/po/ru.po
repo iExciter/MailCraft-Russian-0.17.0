@@ -467,3 +467,6 @@ msgid_plural "{n} days"
 msgstr[0] "{n} день"
 msgstr[1] "{n} дня"
 msgstr[2] "{n} дней"
+
+msgid "Russian localization: Konstantin Yankovoy (iExciter) and ChatGPT."
+msgstr "Русская локализация: Константин Янковой (iExciter) и ChatGPT."
