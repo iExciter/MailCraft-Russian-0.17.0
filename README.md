@@ -1,18 +1,42 @@
 # MailCraft Russian 0.17.0
 
-Русскоязычная сборка MailCraft 0.17.0 для Windows x64.
+Независимая русскоязычная сборка MailCraft 0.17.0 для Windows x64.
 
-> Status: localization and packaging work in progress. This repository does not yet contain a verified installer.
+## Цель проекта
 
-The upstream source is pinned to the `v0.17.0` tag of [UCSLabs/mailcraft](https://github.com/UCSLabs/mailcraft/tree/v0.17.0).
+- Добавить русский язык в штатный механизм локализации MailCraft.
+- Выбирать русский язык по умолчанию для нового профиля приложения.
+- Сохранить английский и остальные языки.
+- Собирать Windows x64 MSI и portable ZIP через GitHub Actions — без инструментов разработки на компьютере пользователя.
 
-## Goal
+## Состав
 
-- Russian interface selected by default on first launch.
-- English remains selectable in settings.
-- Windows x64 MSI built by GitHub Actions.
-- Preserve the upstream application's mail storage and user settings.
+- `crates/i18n/po/ru.po` — начальный русский каталог интерфейса.
+- `crates/i18n/src/russian_tests.rs` — тесты языка, правил множественного числа и формата дат.
+- `scripts/apply-localization.ps1` — накладывает изменения на точный upstream tag `UCSLabs/mailcraft:v0.17.0`.
+- `.github/workflows/build-windows.yml` — сборка и тестирование MSI на Windows runner.
 
-## License
+## Сборка
 
-MailCraft upstream is licensed MIT OR Apache-2.0. See the upstream repository for its notices and third-party licenses. This repository is an independent localization effort and is not an official UCSLabs release.
+Каждое обновление ветки `main` и ручной запуск workflow создают артефакт:
+
+`MailCraft-Russian-0.17.0-Windows-x64`
+
+Внутри — неподписанный MSI и portable ZIP. Установка доступна через вкладку **Actions** → успешный запуск **Build Russian Windows x64** → **Artifacts**.
+
+## Состояние перевода
+
+Каталог — предварительная версия, не полный профессионально вычитанный перевод всего интерфейса. Непереведённые фразы MailCraft показывает на английском. Переведены основные элементы меню, почтовые папки, часть общих действий, названия дней/месяцев, форматы дат и несколько распространённых множественных форм. Перевод нуждается в дальнейшем заполнении и вычитке.
+
+Новые профили получают русский как язык по умолчанию. Существующий профиль, в котором уже сохранён выбор языка, сохраняет его — обновление программы не должно без спроса переписывать настройки пользователя.
+
+## Важные замечания
+
+- Сборка по умолчанию не подписана сертификатом издателя; Windows SmartScreen может показать предупреждение.
+- Установщик собирается из исходников upstream версии 0.17.0 с отдельным русским overlay.
+- Перед распространением публично проверьте лицензионные уведомления и полученные бинарные артефакты.
+- Проект независимый и не является официальным релизом UCSLabs.
+
+## Лицензия
+
+Исходный MailCraft распространяется на условиях MIT или Apache-2.0. См. лицензионные файлы в upstream-репозитории: https://github.com/UCSLabs/mailcraft/tree/v0.17.0.
