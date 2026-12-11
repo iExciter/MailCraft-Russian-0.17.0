@@ -1,0 +1,469 @@
+# Русская локализация MailCraft 0.17.0 — предварительный перевод.
+# Непереведённые сообщения намеренно остаются на английском до полной вычитки.
+msgid ""
+msgstr ""
+"Project-Id-Version: MailCraft 0.17.0\\n"
+"Language: ru\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\\n"
+
+msgid "Inbox"
+msgstr "Входящие"
+
+msgid "Drafts"
+msgstr "Черновики"
+
+msgid "Sent Items"
+msgstr "Отправленные"
+
+msgid "Deleted Items"
+msgstr "Удалённые"
+
+msgid "Junk Email"
+msgstr "Нежелательная почта"
+
+msgid "Archive"
+msgstr "Архивировать"
+
+msgid "Outbox"
+msgstr "Исходящие"
+
+msgid "Snoozed"
+msgstr "Отложенные"
+
+msgid "Favorites"
+msgstr "Избранное"
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Info"
+msgstr "Сведения"
+
+msgid "Open & Export"
+msgstr "Открыть и экспортировать"
+
+msgid "Options"
+msgstr "Параметры"
+
+msgid "Signatures"
+msgstr "Подписи"
+
+msgid "About"
+msgstr "О программе"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Automatic"
+msgstr "Автоматически"
+
+msgid "English"
+msgstr "Английский"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Send / Receive"
+msgstr "Отправить и получить"
+
+msgid "Reply"
+msgstr "Ответить"
+
+msgid "Reply All"
+msgstr "Ответить всем"
+
+msgid "Forward"
+msgstr "Переслать"
+
+msgid "New mail"
+msgstr "Новое письмо"
+
+msgid "New Email"
+msgstr "Новое письмо"
+
+msgid "To"
+msgstr "Кому"
+
+msgid "Cc"
+msgstr "Копия"
+
+msgid "Bcc"
+msgstr "Скрытая копия"
+
+msgid "Subject"
+msgstr "Тема"
+
+msgid "Attach"
+msgstr "Прикрепить"
+
+msgid "Attachment"
+msgstr "Вложение"
+
+msgid "Attachments"
+msgstr "Вложения"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Save As"
+msgstr "Сохранить как"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Move"
+msgstr "Переместить"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Mark as read"
+msgstr "Отметить как прочитанное"
+
+msgid "Mark as unread"
+msgstr "Отметить как непрочитанное"
+
+msgid "Read"
+msgstr "Прочитано"
+
+msgid "Unread"
+msgstr "Не прочитано"
+
+msgid "Today"
+msgstr "Сегодня"
+
+msgid "Yesterday"
+msgstr "Вчера"
+
+msgid "Tomorrow"
+msgstr "Завтра"
+
+msgid "Calendar"
+msgstr "Календарь"
+
+msgid "People"
+msgstr "Контакты"
+
+msgid "Tasks"
+msgstr "Задачи"
+
+msgid "New appointment"
+msgstr "Новая встреча"
+
+msgid "New meeting"
+msgstr "Новое собрание"
+
+msgid "Reminder"
+msgstr "Напоминание"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Mail"
+msgstr "Почта"
+
+msgid "Security"
+msgstr "Безопасность"
+
+msgid "Updates"
+msgstr "Обновления"
+
+msgid "Check for Updates"
+msgstr "Проверить обновления"
+
+msgid "Check for new versions"
+msgstr "Проверять наличие новых версий"
+
+msgid "Install updates automatically"
+msgstr "Устанавливать обновления автоматически"
+
+msgid "Show Contributors"
+msgstr "Показать участников"
+
+msgid "What it is made of"
+msgstr "Из чего сделано приложение"
+
+msgid "Your mail stays yours"
+msgstr "Ваша почта остаётся вашей"
+
+msgid "Search Commands"
+msgstr "Поиск команд"
+
+msgid "OK"
+msgstr "ОК"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Loading"
+msgstr "Загрузка"
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Warning"
+msgstr "Предупреждение"
+
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+msgid "No messages"
+msgstr "Нет сообщений"
+
+msgid "No subject"
+msgstr "Без темы"
+
+msgid "(no subject)"
+msgstr "(без темы)"
+
+msgid "(no recipients)"
+msgstr "(нет получателей)"
+
+msgid "(none)"
+msgstr "(нет)"
+
+msgid "(read only)"
+msgstr "(только чтение)"
+
+msgid "{language} (preview)"
+msgstr "{language} (предварительная версия)"
+
+msgctxt "folder"
+msgid "Inbox"
+msgstr "Входящие"
+
+msgctxt "folder"
+msgid "Drafts"
+msgstr "Черновики"
+
+msgctxt "folder"
+msgid "Sent Items"
+msgstr "Отправленные"
+
+msgctxt "folder"
+msgid "Deleted Items"
+msgstr "Удалённые"
+
+msgctxt "folder"
+msgid "Junk Email"
+msgstr "Нежелательная почта"
+
+msgctxt "folder"
+msgid "Archive"
+msgstr "Архив"
+
+msgctxt "folder"
+msgid "Outbox"
+msgstr "Исходящие"
+
+msgctxt "folder"
+msgid "Snoozed"
+msgstr "Отложенные"
+
+msgctxt "folder"
+msgid "Favorites"
+msgstr "Избранное"
+
+msgid "Monday"
+msgstr "понедельник"
+
+msgid "Tuesday"
+msgstr "вторник"
+
+msgid "Wednesday"
+msgstr "среда"
+
+msgid "Thursday"
+msgstr "четверг"
+
+msgid "Friday"
+msgstr "пятница"
+
+msgid "Saturday"
+msgstr "суббота"
+
+msgid "Sunday"
+msgstr "воскресенье"
+
+msgid "Mon"
+msgstr "пн"
+
+msgid "Tue"
+msgstr "вт"
+
+msgid "Wed"
+msgstr "ср"
+
+msgid "Thu"
+msgstr "чт"
+
+msgid "Fri"
+msgstr "пт"
+
+msgid "Sat"
+msgstr "сб"
+
+msgid "Sun"
+msgstr "вс"
+
+msgid "January"
+msgstr "января"
+
+msgid "February"
+msgstr "февраля"
+
+msgid "March"
+msgstr "марта"
+
+msgid "April"
+msgstr "апреля"
+
+msgid "May"
+msgstr "мая"
+
+msgid "June"
+msgstr "июня"
+
+msgid "July"
+msgstr "июля"
+
+msgid "August"
+msgstr "августа"
+
+msgid "September"
+msgstr "сентября"
+
+msgid "October"
+msgstr "октября"
+
+msgid "November"
+msgstr "ноября"
+
+msgid "December"
+msgstr "декабря"
+
+msgid "Jan"
+msgstr "янв."
+
+msgid "Feb"
+msgstr "фев."
+
+msgid "Mar"
+msgstr "мар."
+
+msgid "Apr"
+msgstr "апр."
+
+msgid "Jun"
+msgstr "июн."
+
+msgid "Jul"
+msgstr "июл."
+
+msgid "Aug"
+msgstr "авг."
+
+msgid "Sep"
+msgstr "сен."
+
+msgid "Oct"
+msgstr "окт."
+
+msgid "Nov"
+msgstr "нояб."
+
+msgid "Dec"
+msgstr "дек."
+
+msgid "{weekday}, {month} {day}, {year}"
+msgstr "{weekday}, {day} {month} {year} г."
+
+msgid "{month} {day}, {year}"
+msgstr "{day} {month} {year} г."
+
+msgid "{month}/{day}/{year}"
+msgstr "{day}.{month}.{year}"
+
+msgid "{month} {year}"
+msgstr "{month} {year} г."
+
+msgid "{month} {day}"
+msgstr "{day} {month}"
+
+msgid "{weekday}, {month} {day}"
+msgstr "{weekday}, {day} {month}"
+
+msgid "{weekday}, {date}"
+msgstr "{weekday}, {date}"
+
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+msgid "{weekday} {date} {time}"
+msgstr "{weekday}, {date} {time}"
+
+msgid "AM"
+msgstr "ДП"
+
+msgid "PM"
+msgstr "ПП"
+
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "{n} сообщение"
+msgstr[1] "{n} сообщения"
+msgstr[2] "{n} сообщений"
+
+msgid "{n} new message"
+msgid_plural "{n} new messages"
+msgstr[0] "{n} новое сообщение"
+msgstr[1] "{n} новых сообщения"
+msgstr[2] "{n} новых сообщений"
+
+msgid "{n} minute"
+msgid_plural "{n} minutes"
+msgstr[0] "{n} минута"
+msgstr[1] "{n} минуты"
+msgstr[2] "{n} минут"
+
+msgid "{n} hour"
+msgid_plural "{n} hours"
+msgstr[0] "{n} час"
+msgstr[1] "{n} часа"
+msgstr[2] "{n} часов"
+
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} день"
+msgstr[1] "{n} дня"
+msgstr[2] "{n} дней"
