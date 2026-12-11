@@ -260,4 +260,32 @@ New-Item -ItemType Directory -Force -Path (Split-Path $catalogueTarget) | Out-Nu
 Copy-Item -LiteralPath $catalogueSource -Destination $catalogueTarget -Force
 Copy-Item -LiteralPath (Join-Path $OverlayRoot 'crates\i18n\src\russian_tests.rs') -Destination (Join-Path $UpstreamRoot 'crates\i18n\src\russian_tests.rs') -Force
 
+
+# Recolour the original MailCraft artwork in a Vice City-inspired neon palette.
+# The vector geometry remains the upstream artwork; xtask regenerates every platform icon from it.
+$iconPath = Join-Path $UpstreamRoot 'assets/app-icon/source/mailcraft.svg'
+$icon = [System.IO.File]::ReadAllText($iconPath, [System.Text.Encoding]::UTF8)
+$palette = [ordered]@{
+    '#4fd8ff' = '#ff83d2'
+    '#0f68f0' = '#8c42ff'
+    '#0634c4' = '#17145f'
+    '#3fa9f6' = '#23d8ff'
+    '#b4d4fb' = '#f7c4f0'
+    '#6d9ff1' = '#6b47c9'
+    '#9acffc' = '#ff8bd1'
+    '#4d97f2' = '#b63cff'
+    '#6f9cf1' = '#f45bb8'
+    '#1c69e2' = '#ff3fa4'
+    '#58d3fb' = '#35e7ff'
+    '#3f96f3' = '#00a9e8'
+    '#9ee6ff' = '#d9fbff'
+    '#c9f0ff' = '#eafcff'
+    '#03237e' = '#160a55'
+}
+foreach ($old in $palette.Keys) {
+    if (-not $icon.Contains($old)) { throw "Expected original icon colour $old was not found" }
+    $icon = $icon.Replace($old, $palette[$old])
+}
+[System.IO.File]::WriteAllText($iconPath, $icon, [System.Text.UTF8Encoding]::new($false))
+
 Write-Output 'Russian localization overlay applied to the pinned MailCraft 0.17.0 source.'
