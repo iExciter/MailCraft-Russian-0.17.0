@@ -168,16 +168,45 @@ Replace-Once 'crates/ui-egui/src/dates.rs' @'
 '@
 
 Replace-Once 'crates/ui-egui/src/lib.rs' @'
-            language: i18n::AUTO.into(),
+    /// Interface language: auto or a language code.
+    pub language: String,
 '@ @'
-            // Russian is the default for a fresh profile in this localized distribution.
-            language: "ru".into(),
+    /// Interface language: auto or a language code.
+    pub language: String,
+    /// One-time migration of the upstream Automatic default to Russian in this localized build.
+    #[serde(default)]
+    pub russian_default_migrated: bool,
 '@
 
 Replace-Once 'crates/ui-egui/src/lib.rs' @'
-        r#"{\"language\": \"auto\"|\"en\"|\"fr\"|\"de\"|\"es\"|\"it\"|\"nl\"|\"ro\"|\"hu\"|\"pl\"|\"sl\"|\"cs\"|\"zh_CN\"|\"ka\"|\"ja\"|\"he\"|\"pt_BR\"|\"pt_PT\"|\"tr\"|\"pseudo\"}"#,
+            language: i18n::AUTO.into(),
+            options: fresh_options(),
 '@ @'
-        r#"{\"language\": \"auto\"|\"en\"|\"fr\"|\"de\"|\"es\"|\"it\"|\"nl\"|\"ro\"|\"ru\"|\"hu\"|\"pl\"|\"sl\"|\"cs\"|\"zh_CN\"|\"ka\"|\"ja\"|\"he\"|\"pt_BR\"|\"pt_PT\"|\"tr\"|\"pseudo\"}"#,
+            language: "ru".into(),
+            russian_default_migrated: false,
+            options: fresh_options(),
+'@
+
+Replace-Once 'crates/ui-egui/src/lib.rs' @'
+        r#"{"language": "auto"|"en"|"fr"|"de"|"es"|"it"|"nl"|"ro"|"hu"|"pl"|"sl"|"cs"|"zh_CN"|"ka"|"ja"|"he"|"pt_BR"|"pt_PT"|"tr"|"pseudo"}"#,
+'@ @'
+        r#"{"language": "auto"|"en"|"fr"|"de"|"es"|"it"|"nl"|"ro"|"ru"|"hu"|"pl"|"sl"|"cs"|"zh_CN"|"ka"|"ja"|"he"|"pt_BR"|"pt_PT"|"tr"|"pseudo"}"#,
+'@
+
+Replace-Once 'apps/mailcraft/src/main.rs' @'
+        Ok(ui) => return (Some(ui), None),
+'@ @'
+        Ok(mut ui) => {
+            if !ui.russian_default_migrated {
+                // A previously installed upstream copy used Automatic by default. Change only
+                // that implicit choice; preserve an explicitly selected language.
+                if ui.language.eq_ignore_ascii_case("auto") {
+                    ui.language = "ru".into();
+                }
+                ui.russian_default_migrated = true;
+            }
+            return (Some(ui), None);
+        }
 '@
 
 $catalogueSource = Join-Path $OverlayRoot 'crates\i18n\po\ru.po'
