@@ -61,35 +61,6 @@ Replace-Once 'crates/i18n/src/lib.rs' @'
         Lang::Hungarian,
 '@
 
-# Offer only English and Russian in the language picker. English is built into
-# MailCraft and remains the fallback for untranslated catalogue entries.
-Replace-Once 'crates/i18n/src/lib.rs' @'
-    pub const ALL: [Lang; 20] = [
-        Lang::English,
-        Lang::French,
-        Lang::German,
-        Lang::Spanish,
-        Lang::Italian,
-        Lang::Dutch,
-        Lang::Romanian,
-        Lang::Russian,
-        Lang::Hungarian,
-        Lang::Polish,
-        Lang::Slovenian,
-        Lang::Czech,
-        Lang::ChineseSimplified,
-        Lang::Georgian,
-        Lang::Japanese,
-        Lang::Hebrew,
-        Lang::PortugueseBrazil,
-        Lang::PortuguesePortugal,
-        Lang::Turkish,
-        Lang::Pseudo,
-    ];
-'@ @'
-    pub const ALL: [Lang; 2] = [Lang::English, Lang::Russian];
-'@
-
 # Make the Windows Installer package Russian and use WiX's Russian standard dialogs.
 Replace-Once 'packaging/windows/mailcraft.wxs' 'Language="1033"' 'Language="1049"'
 Replace-Once 'packaging/windows/mailcraft.wxs' 'Value="Launch MailCraft"' 'Value="Запустить MailCraft"'
@@ -202,6 +173,33 @@ Replace-Once 'crates/ui-egui/src/dates.rs' @'
         Lang::Romanian => &Lang::Romanian,
         Lang::Russian => &Lang::Russian,
         Lang::Hungarian => &Lang::Hungarian,
+'@
+
+# The settings picker intentionally offers only Russian and English. Keep the
+# full upstream language registry intact for catalogue compilation and tests.
+Replace-Once 'crates/ui-egui/src/backstage.rs' @'
+        let auto = app.ui.language == crate::i18n::AUTO;
+        let cur = app.language();
+        let shown = if auto { tl!("Automatic").to_string() } else { name(cur) };
+        egui::ComboBox::from_id_salt("opt_language").selected_text(shown).show_ui(ui, |ui| {
+            if ui.selectable_label(auto, tl!("Automatic")).clicked() {
+                let _ = app.run("ui.language", json!({"language": crate::i18n::AUTO}));
+            }
+            for l in crate::i18n::Lang::available() {
+                if ui.selectable_label(!auto && l == cur, name(l)).clicked() {
+                    let _ = app.run("ui.language", json!({"language": l.code()}));
+                }
+            }
+        });
+'@ @'
+        let cur = app.language();
+        egui::ComboBox::from_id_salt("opt_language").selected_text(name(cur)).show_ui(ui, |ui| {
+            for l in [crate::i18n::Lang::Russian, crate::i18n::Lang::English] {
+                if ui.selectable_label(l == cur, name(l)).clicked() {
+                    let _ = app.run("ui.language", json!({"language": l.code()}));
+                }
+            }
+        });
 '@
 
 # Credit the independent Russian localization team on About > About.
