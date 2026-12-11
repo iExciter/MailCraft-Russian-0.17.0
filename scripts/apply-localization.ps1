@@ -61,6 +61,41 @@ Replace-Once 'crates/i18n/src/lib.rs' @'
         Lang::Hungarian,
 '@
 
+# Offer only English and Russian in the language picker. English is built into
+# MailCraft and remains the fallback for untranslated catalogue entries.
+Replace-Once 'crates/i18n/src/lib.rs' @'
+    pub const ALL: [Lang; 20] = [
+        Lang::English,
+        Lang::French,
+        Lang::German,
+        Lang::Spanish,
+        Lang::Italian,
+        Lang::Dutch,
+        Lang::Romanian,
+        Lang::Russian,
+        Lang::Hungarian,
+        Lang::Polish,
+        Lang::Slovenian,
+        Lang::Czech,
+        Lang::ChineseSimplified,
+        Lang::Georgian,
+        Lang::Japanese,
+        Lang::Hebrew,
+        Lang::PortugueseBrazil,
+        Lang::PortuguesePortugal,
+        Lang::Turkish,
+        Lang::Pseudo,
+    ];
+'@ @'
+    pub const ALL: [Lang; 2] = [Lang::English, Lang::Russian];
+'@
+
+# Make the Windows Installer package Russian and use WiX's Russian standard dialogs.
+Replace-Once 'packaging/windows/mailcraft.wxs' 'Language="1033"' 'Language="1049"'
+Replace-Once 'packaging/windows/mailcraft.wxs' 'Value="Launch MailCraft"' 'Value="Запустить MailCraft"'
+Replace-Once 'packaging/windows/package.ps1' '-ext WixToolset.UI.wixext -ext WixToolset.Util.wixext `' '-ext WixToolset.UI.wixext -ext WixToolset.Util.wixext -culture ru-RU `'
+Replace-Once 'packaging/windows/package.ps1' "MailCraft is dual-licensed under the MIT License or the Apache License, Version 2.0, at your option. Both license texts follow. Bundled fonts and other third-party material keep their own open licenses, listed in NOTICE and ATTRIBUTION.md at https://github.com/UCSLabs/mailcraft. The US English spelling dictionary keeps its own copyright notice, installed beside the program as LICENSE-en_US-dictionary.txt." "MailCraft распространяется на условиях лицензии MIT или Apache License 2.0 по выбору пользователя. Ниже приведены тексты обеих лицензий. Шрифты и другие сторонние материалы распространяются на собственных условиях; сведения о них приведены в файлах NOTICE и ATTRIBUTION.md на https://github.com/UCSLabs/mailcraft. Словарь проверки правописания для американского английского сопровождается отдельным уведомлением об авторских правах, которое устанавливается рядом с программой."
+
 Replace-Once 'crates/i18n/src/lib.rs' @'
             Lang::Dutch => "nl",
             Lang::Romanian => "ro",
