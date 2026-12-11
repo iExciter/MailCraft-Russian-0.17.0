@@ -183,7 +183,7 @@ Replace-Once 'crates/ui-egui/src/lib.rs' @'
             options: fresh_options(),
 '@ @'
             language: "ru".into(),
-            russian_default_migrated: false,
+            russian_default_migrated: true,
             options: fresh_options(),
 '@
 
