@@ -470,3 +470,357 @@ msgstr[2] "{n} дней"
 
 msgid "Russian localization: Konstantin Yankovoy (iExciter) and ChatGPT."
 msgstr "Русская локализация: Константин Янковой (iExciter) и ChatGPT."
+
+
+# Account setup
+msgid "Add Account"
+msgstr "Добавить учётную запись"
+
+msgid "Add an account"
+msgstr "Добавление учётной записи"
+
+msgid "Type your address. MailCraft finds your mail servers and how you sign in."
+msgstr "Введите адрес почты. MailCraft найдёт почтовые серверы и способ входа."
+
+msgid "Email address"
+msgstr "Адрес электронной почты"
+
+msgid "Advanced options"
+msgstr "Дополнительные параметры"
+
+msgid "Let me set up my account manually"
+msgstr "Настроить учётную запись вручную"
+
+msgid "Your name"
+msgstr "Ваше имя"
+
+msgid "The name people you write to will see"
+msgstr "Это имя будут видеть получатели ваших писем"
+
+msgid "Gmail account"
+msgstr "Учётная запись Gmail"
+
+msgid "This provider wants an app password (made in the account's security settings), not the everyday one."
+msgstr "Для этого почтового сервиса нужен пароль приложения (создаётся в настройках безопасности учётной записи), а не обычный пароль."
+
+msgid "Google sign-in is not configured for this build. Use an app password instead."
+msgstr "В этой сборке не настроен вход через Google. Используйте пароль приложения."
+
+msgid "Use a Google app password, not your everyday Google account password."
+msgstr "Используйте пароль приложения Google, а не обычный пароль от аккаунта Google."
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Once it has worked, your system's credential store keeps it for next time. It is never written to the mailbox."
+msgstr "После успешного входа пароль сохранится в защищённом хранилище Windows. В файл почтового ящика он не записывается."
+
+msgid "User name"
+msgstr "Имя пользователя"
+
+msgid "Incoming mail (IMAP)"
+msgstr "Входящая почта (IMAP)"
+
+msgid "Outgoing mail (SMTP)"
+msgstr "Исходящая почта (SMTP)"
+
+msgid "My outgoing server needs no sign-in"
+msgstr "Для исходящего сервера не требуется вход"
+
+msgid "My outgoing server uses different sign-in details"
+msgstr "Для исходящего сервера используются другие данные входа"
+
+msgid "Connect"
+msgstr "Подключить"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "How do I make an app password?"
+msgstr "Как создать пароль приложения?"
+
+msgid "Turn on 2-Step Verification for your Google account, if it isn't on yet: Google offers app passwords only then."
+msgstr "Включите двухэтапную аутентификацию в аккаунте Google, если она ещё не включена: пароли приложений доступны только после этого."
+
+msgid "Open Google's App passwords page, sign in to the account you are adding, type a name such as MailCraft and press Create."
+msgstr "Откройте страницу паролей приложений Google, войдите в добавляемый аккаунт, укажите название, например MailCraft, и нажмите «Создать»."
+
+msgid "Copy the 16-letter password Google shows, which it shows only once, and paste it here."
+msgstr "Скопируйте показанный Google 16-значный пароль (он отображается только один раз) и вставьте его сюда."
+
+msgid "Google didn't accept the password. An account with 2-Step Verification needs an app password: make one on Google's App passwords page, then paste it here in place of your usual password."
+msgstr "Google не принял пароль. Для аккаунта с двухэтапной аутентификацией нужен пароль приложения. Создайте его на странице паролей приложений Google и вставьте сюда вместо обычного пароля."
+
+# Calendar and ribbon
+msgid "New Appointment"
+msgstr "Создать встречу"
+
+msgid "New Meeting"
+msgstr "Создать собрание"
+
+msgid "Next 7 Days"
+msgstr "Следующие 7 дней"
+
+msgid "Day"
+msgstr "День"
+
+msgid "Work Week"
+msgstr "Рабочая неделя"
+
+msgid "Week"
+msgstr "Неделя"
+
+msgid "Month"
+msgstr "Месяц"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Cut"
+msgstr "Вырезать"
+
+msgid "Paste"
+msgstr "Вставить"
+
+msgid "Open Calendar"
+msgstr "Открыть календарь"
+
+msgid "Search Calendar"
+msgstr "Поиск в календаре"
+
+msgid "Email Calendar"
+msgstr "Отправить календарь по почте"
+
+msgid "Save Calendar"
+msgstr "Сохранить календарь"
+
+msgid "New Contact"
+msgstr "Создать контакт"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Email"
+msgstr "Электронная почта"
+
+msgid "Meeting"
+msgstr "Собрание"
+
+msgid "Edit Contact"
+msgstr "Изменить контакт"
+
+msgid "Favorite"
+msgstr "В избранное"
+
+msgid "Categorize"
+msgstr "Категория"
+
+msgid "Merge Duplicates"
+msgstr "Объединить дубликаты"
+
+msgid "Forward Contact"
+msgstr "Переслать контакт"
+
+msgid "Export Contacts"
+msgstr "Экспортировать контакты"
+
+msgid "Import"
+msgstr "Импорт"
+
+msgid "No contacts yet"
+msgstr "Пока нет контактов"
+
+msgid "New Task"
+msgstr "Создать задачу"
+
+# File / backstage
+msgid "Bring in"
+msgstr "Импорт"
+
+msgid "Save out"
+msgstr "Экспорт"
+
+msgid "Import a Folder of Mailboxes"
+msgstr "Импортировать папку с почтовыми ящиками"
+
+msgid "Every mailbox file under a folder, keeping its subfolders, into one new folder"
+msgstr "Импортировать все файлы почтовых ящиков из папки в одну новую папку, сохранив структуру подпапок"
+
+msgid "Import a .pst File"
+msgstr "Импортировать файл .pst"
+
+msgid "Open Mailbox File"
+msgstr "Открыть файл почтового ящика"
+
+msgid "Replace what is open with a .mailcraft file"
+msgstr "Заменить текущий почтовый ящик данными из файла .mailcraft"
+
+msgid "Save Mailbox As"
+msgstr "Сохранить почтовый ящик как"
+
+msgid "Everything here in one .mailcraft file"
+msgstr "Сохранить все данные в одном файле .mailcraft"
+
+msgid "Save Message As"
+msgstr "Сохранить письмо как"
+
+msgid "The selected message, as .eml"
+msgstr "Сохранить выбранное письмо в формате .eml"
+
+msgid "Save as PDF"
+msgstr "Сохранить в PDF"
+
+msgid "The selected messages as they print, as .pdf"
+msgstr "Сохранить выбранные письма в PDF в том виде, в котором они будут напечатаны"
+
+msgid "Export Folder"
+msgstr "Экспортировать папку"
+
+msgid "The messages of the folder in view, as .mbox"
+msgstr "Экспортировать письма из открытой папки в формате .mbox"
+
+msgid "Export Contacts"
+msgstr "Экспортировать контакты"
+
+msgid "Every contact, as .vcf"
+msgstr "Экспортировать все контакты в формате .vcf"
+
+msgid "Sample Mailbox"
+msgstr "Демонстрационный почтовый ящик"
+
+msgid "Invented mail, meetings, people and tasks to try things on"
+msgstr "Примеры писем, встреч, контактов и задач для знакомства с программой"
+
+msgid "Empty Mailbox"
+msgstr "Пустой почтовый ящик"
+
+msgid "Nothing in it: replaces what is open here"
+msgstr "Создать пустой ящик вместо открытого"
+
+# Settings and signatures
+msgid "Close to system tray"
+msgstr "Сворачивать в системный трей"
+
+msgid "When MailCraft starts, show"
+msgstr "При запуске MailCraft открывать"
+
+msgid "Clock"
+msgstr "Часы"
+
+msgid "Automatic (the language's)"
+msgstr "Автоматически (по языку интерфейса)"
+
+msgid "Interface theme"
+msgstr "Тема интерфейса"
+
+msgid "Use system setting"
+msgstr "Как в системе"
+
+msgid "Dark theme"
+msgstr "Тёмная тема"
+
+msgid "Neutral grey"
+msgstr "Нейтральный серый"
+
+msgid "Animations"
+msgstr "Анимация"
+
+msgid "High contrast"
+msgstr "Высокая контрастность"
+
+msgid "Accent"
+msgstr "Цветовой акцент"
+
+msgid "Custom color"
+msgstr "Свой цвет"
+
+msgid "Interface size"
+msgstr "Размер интерфейса"
+
+msgid "Swipe horizontally over a message to run its chosen action. On Windows, a horizontal mouse wheel can also trigger it."
+msgstr "Проведите по письму по горизонтали, чтобы выполнить выбранное действие. В Windows его также можно вызвать горизонтальным колесом мыши."
+
+msgid "Swipe to the left"
+msgstr "Смахивание влево"
+
+msgid "Swipe to the right"
+msgstr "Смахивание вправо"
+
+msgid "Mark a message as read when it is opened in the reading pane"
+msgstr "Отмечать письмо как прочитанное при открытии в области чтения"
+
+msgid "Include the original message when replying"
+msgstr "Включать исходное письмо в ответ"
+
+msgid "Automatic bulleted and numbered lists"
+msgstr "Автоматически создавать маркированные и нумерованные списки"
+
+msgid "Capitalize the first word of sentences"
+msgstr "Писать первое слово предложения с заглавной буквы"
+
+msgid "Open new messages, replies and forwards in a new window"
+msgstr "Открывать новые письма, ответы и пересылки в отдельном окне"
+
+msgid "Preview lines in the message list"
+msgstr "Число строк предварительного просмотра в списке писем"
+
+msgid "Messages to download per folder"
+msgstr "Количество загружаемых писем в каждой папке"
+
+msgid "Wait before sending"
+msgstr "Задержка перед отправкой"
+
+msgid "Spelling"
+msgstr "Проверка правописания"
+
+msgid "Check spelling as you type"
+msgstr "Проверять правописание при вводе"
+
+msgid "Default spelling language"
+msgstr "Язык проверки правописания"
+
+msgid "Choose default signatures"
+msgstr "Выбор подписей по умолчанию"
+
+msgid "New messages"
+msgstr "Новые письма"
+
+msgid "Replies and forwards"
+msgstr "Ответы и пересылки"
+
+msgid "Make a signature with New."
+msgstr "Создайте подпись с помощью кнопки «Создать»."
+
+msgid "Rename"
+msgstr "Переименовать"
+
+# About / build identification
+msgid "Version {version}"
+msgstr "Версия {version}-RU"
+
+msgid "Mail, calendar, people and tasks, written from scratch in Rust. It runs natively on macOS, Windows, Linux and BSD, and in the browser."
+msgstr "Почта, календарь, контакты и задачи. Приложение полностью написано на Rust и работает в Windows, macOS, Linux, BSD и браузере."
+
+msgid "Open source under the MIT License or the Apache License 2.0, at your option."
+msgstr "Открытый исходный код. Лицензия MIT или Apache License 2.0 — на ваш выбор."
+
+msgid "Russian localization: Konstantin Yankovoy (iExciter) and ChatGPT."
+msgstr "Русская локализация: Константин Янковой (iExciter) и ChatGPT."
+
+msgid "Contributors"
+msgstr "Участники проекта"
+
+msgid "Testers"
+msgstr "Тестировщики"
+
+msgid "Check for Updates"
+msgstr "Проверить обновления"
+
+msgid "Once a day. Only GitHub is asked; nothing about you or your mail is sent."
+msgstr "Раз в день. Запрашивается только GitHub; сведения о вас и вашей почте не передаются."
+
+msgid "The interface fonts are Inter, Source Sans 3 and JetBrains Mono (SIL Open Font License 1.1). Every icon is drawn in code and is original work. No artwork, fonts or text from other mail programs are included."
+msgstr "В интерфейсе используются шрифты Inter, Source Sans 3 и JetBrains Mono (SIL Open Font License 1.1). Все значки нарисованы специально для MailCraft. Графика, шрифты и тексты из других почтовых программ не используются."
+
+msgid "Messages are shown without running anything in them, and the pictures a message keeps on the web are downloaded only when you ask. Passwords are kept in memory only while the app is open."
+msgstr "Письма отображаются без запуска содержащегося в них кода. Изображения из интернета загружаются только по вашему запросу. Пароли хранятся в памяти лишь пока приложение открыто."
