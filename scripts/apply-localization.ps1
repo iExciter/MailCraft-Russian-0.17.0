@@ -17,7 +17,7 @@ function Replace-Once([string]$RelativePath, [string]$Old, [string]$New) {
 }
 
 $manifest = [System.IO.File]::ReadAllText((Join-Path $UpstreamRoot 'Cargo.toml'))
-if ($manifest -notmatch 'version\s*=\s*"0\.17\.0"') { throw 'Upstream source is not MailCraft 0.17.0' }
+if ($manifest -notmatch 'version\s*=\s*"0\.17\.1"') { throw 'Upstream source is not MailCraft 0.17.1' }
 
 Replace-Once 'crates/i18n/src/lib.rs' @'
 #[cfg(test)]
@@ -288,4 +288,4 @@ foreach ($old in $palette.Keys) {
 }
 [System.IO.File]::WriteAllText($iconPath, $icon, [System.Text.UTF8Encoding]::new($false))
 
-Write-Output 'Russian localization overlay applied to the pinned MailCraft 0.17.0 source.'
+Write-Output 'Russian localization overlay applied to the pinned MailCraft 0.17.1 source.'
