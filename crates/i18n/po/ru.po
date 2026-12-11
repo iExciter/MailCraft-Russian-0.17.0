@@ -1,8 +1,8 @@
-# Русская локализация MailCraft 0.17.0 — предварительный перевод.
+# Русская локализация MailCraft 0.17.1 — предварительный перевод.
 # Непереведённые сообщения намеренно остаются на английском до полной вычитки.
 msgid ""
 msgstr ""
-"Project-Id-Version: MailCraft 0.17.0\n"
+"Project-Id-Version: MailCraft 0.17.1\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -849,3 +849,126 @@ msgstr "Этот почтовый ящик хранится только на э
 
 msgid "Your mail stays yours"
 msgstr "Ваша почта остаётся вашей"
+
+msgid "Unread/Read"
+msgstr "Прочитано / не прочитано"
+
+msgid "Filter Email"
+msgstr "Фильтр писем"
+
+msgid "Resend Message"
+msgstr "Отправить повторно"
+
+msgid "Pin"
+msgstr "Закрепить"
+
+msgid "Related"
+msgstr "Связанные элементы"
+
+msgid "From Sender"
+msgstr "От отправителя"
+
+msgid "Send/Receive All Folders"
+msgstr "Отправить и получить для всех папок"
+
+msgid "Search mail"
+msgstr "Поиск писем"
+
+msgid "Current Folder"
+msgstr "Текущая папка"
+
+msgid "Search people"
+msgstr "Поиск контактов"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "View"
+msgstr "Вид"
+
+msgid "Help"
+msgstr "Справка"
+
+msgid "Mail to keep offline"
+msgstr "Почта для автономной работы"
+
+msgid "Subscribe to Internet Calendar"
+msgstr "Подписаться на интернет-календарь"
+
+msgid "Every event and task, as .ics"
+msgstr "Все события и задачи в формате .ics"
+
+msgid "No downloaded pictures are kept on this computer."
+msgstr "На этом компьютере нет сохранённых загруженных изображений."
+
+msgid "Show sender images from Gravatar, favicon.im and Google"
+msgstr "Показывать изображения отправителей из Gravatar, favicon.im и Google"
+
+msgid "Show picture attachments as pictures"
+msgstr "Показывать вложенные изображения прямо в письмах"
+
+msgid "Preview attachments with local PdfCraft and PhotoCraft"
+msgstr "Предварительно просматривать вложения с помощью локальных PdfCraft и PhotoCraft"
+
+msgid "Remember passwords and sign-ins on this computer"
+msgstr "Запоминать пароли и данные входа на этом компьютере"
+
+msgid "Send and receive automatically"
+msgstr "Автоматически отправлять и получать почту"
+
+msgid "Your certificates and keys"
+msgstr "Ваши сертификаты и ключи"
+
+msgid "Import a certificate (.p12)…"
+msgstr "Импортировать сертификат (.p12)…"
+
+msgid "Import an OpenPGP key (.asc)…"
+msgstr "Импортировать ключ OpenPGP (.asc)…"
+
+msgid "Public keys of other people"
+msgstr "Открытые ключи других пользователей"
+
+msgid "No certificates or keys were found on this computer."
+msgstr "На этом компьютере не найдено сертификатов или ключей."
+
+msgid "No Public keys are kept yet."
+msgstr "Открытые ключи пока не добавлены."
+
+msgid "Week starts on"
+msgstr "Первый день недели"
+
+msgid "Working hours"
+msgstr "Рабочее время"
+
+msgid "Use my own working hours"
+msgstr "Использовать мой график работы"
+
+msgid "Reminder for new appointments"
+msgstr "Напоминание о новых встречах"
+
+msgid "Time scale"
+msgstr "Шаг временной шкалы"
+
+msgid "Show week numbers in the Month view and the date navigator"
+msgstr "Показывать номера недель в режиме месяца и навигаторе дат"
+
+msgid "Delete meeting requests from the Inbox after responding"
+msgstr "Удалять приглашения на собрания из папки «Входящие» после ответа"
+
+msgid "Time zone"
+msgstr "Часовой пояс"
+
+msgid "Second time zone"
+msgstr "Второй часовой пояс"
+
+msgid "Show in the time bar"
+msgstr "Показывать на временной шкале"
+
+msgid "Needs Check for new versions."
+msgstr "Требуется проверка наличия новых версий."
+
+msgid "Everything the interface does is a command: {n} of them, covering {percent} of the feature catalog."
+msgstr "Всё, что можно сделать в интерфейсе, доступно как команда: {n} команд, охватывающих {percent} функций."
+
+msgid "Nothing to do here."
+msgstr "Здесь пока нет задач."
