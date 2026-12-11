@@ -1,6 +1,6 @@
-# MailCraft Russian 0.17.0
+# MailCraft Russian 0.17.1
 
-Независимая русскоязычная сборка MailCraft 0.17.0 для Windows x64.
+Независимая русскоязычная сборка MailCraft 0.17.1 для Windows x64.
 
 ## Цель проекта
 
@@ -13,14 +13,14 @@
 
 - `crates/i18n/po/ru.po` — начальный русский каталог интерфейса.
 - `crates/i18n/src/russian_tests.rs` — тесты языка, правил множественного числа и формата дат.
-- `scripts/apply-localization.ps1` — накладывает изменения на точный upstream tag `UCSLabs/mailcraft:v0.17.0`.
+- `scripts/apply-localization.ps1` — накладывает изменения на точный upstream tag `UCSLabs/mailcraft:v0.17.1`.
 - `.github/workflows/build-windows.yml` — сборка и тестирование MSI на Windows runner.
 
 ## Сборка
 
 Каждое обновление ветки `main` и ручной запуск workflow создают артефакт:
 
-`MailCraft-Russian-0.17.0-Windows-x64`
+`MailCraft-Russian-0.17.1-Windows-x64`
 
 Внутри — неподписанный MSI и portable ZIP. Установка доступна через вкладку **Actions** → успешный запуск **Build Russian Windows x64** → **Artifacts**.
 
@@ -33,10 +33,10 @@
 ## Важные замечания
 
 - Сборка по умолчанию не подписана сертификатом издателя; Windows SmartScreen может показать предупреждение.
-- Установщик собирается из исходников upstream версии 0.17.0 с отдельным русским overlay.
+- Установщик собирается из исходников upstream версии 0.17.1 с отдельным русским overlay.
 - Перед распространением публично проверьте лицензионные уведомления и полученные бинарные артефакты.
 - Проект независимый и не является официальным релизом UCSLabs.
 
 ## Лицензия
 
-Исходный MailCraft распространяется на условиях MIT или Apache-2.0. См. лицензионные файлы в upstream-репозитории: https://github.com/UCSLabs/mailcraft/tree/v0.17.0.
+Исходный MailCraft распространяется на условиях MIT или Apache-2.0. См. лицензионные файлы в upstream-репозитории: https://github.com/UCSLabs/mailcraft/tree/v0.17.1.
