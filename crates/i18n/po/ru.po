@@ -471,7 +471,6 @@ msgstr[2] "{n} дней"
 msgid "Russian localization: Konstantin Yankovoy (iExciter) and ChatGPT."
 msgstr "Русская локализация: Константин Янковой (iExciter) и ChatGPT."
 
-
 # Account setup
 msgid "Add Account"
 msgstr "Добавить учётную запись"
@@ -573,9 +572,6 @@ msgstr "Неделя"
 msgid "Month"
 msgstr "Месяц"
 
-msgid "Copy"
-msgstr "Копировать"
-
 msgid "Cut"
 msgstr "Вырезать"
 
@@ -596,9 +592,6 @@ msgstr "Сохранить календарь"
 
 msgid "New Contact"
 msgstr "Создать контакт"
-
-msgid "Delete"
-msgstr "Удалить"
 
 msgid "Email"
 msgstr "Электронная почта"
@@ -678,9 +671,6 @@ msgstr "Экспортировать папку"
 
 msgid "The messages of the folder in view, as .mbox"
 msgstr "Экспортировать письма из открытой папки в формате .mbox"
-
-msgid "Export Contacts"
-msgstr "Экспортировать контакты"
 
 msgid "Every contact, as .vcf"
 msgstr "Экспортировать все контакты в формате .vcf"
@@ -804,17 +794,11 @@ msgstr "Почта, календарь, контакты и задачи. При
 msgid "Open source under the MIT License or the Apache License 2.0, at your option."
 msgstr "Открытый исходный код. Лицензия MIT или Apache License 2.0 — на ваш выбор."
 
-msgid "Russian localization: Konstantin Yankovoy (iExciter) and ChatGPT."
-msgstr "Русская локализация: Константин Янковой (iExciter) и ChatGPT."
-
 msgid "Contributors"
 msgstr "Участники проекта"
 
 msgid "Testers"
 msgstr "Тестировщики"
-
-msgid "Check for Updates"
-msgstr "Проверить обновления"
 
 msgid "Once a day. Only GitHub is asked; nothing about you or your mail is sent."
 msgstr "Раз в день. Запрашивается только GitHub; сведения о вас и вашей почте не передаются."
@@ -824,3 +808,44 @@ msgstr "В интерфейсе используются шрифты Inter, Sou
 
 msgid "Messages are shown without running anything in them, and the pictures a message keeps on the web are downloaded only when you ask. Passwords are kept in memory only while the app is open."
 msgstr "Письма отображаются без запуска содержащегося в них кода. Изображения из интернета загружаются только по вашему запросу. Пароли хранятся в памяти лишь пока приложение открыто."
+
+
+# About screen and localization version marker
+msgid "About MailCraft"
+msgstr "О программе MailCraft"
+
+msgid "Version {version}"
+msgstr "Версия {version}-RU"
+
+msgid "Testers"
+msgstr "Тестировщики"
+
+msgid "Once a day. Only GitHub is asked; nothing about you or your mail is sent."
+msgstr "Раз в день. Запрашивается только GitHub; сведения о вас и вашей почте не передаются."
+
+msgid "No events in view"
+msgstr "Нет событий для отображения"
+
+msgid "No contacts"
+msgstr "Нет контактов"
+
+msgid "Contacts"
+msgstr "Контакты"
+
+msgid "My Calendars"
+msgstr "Мои календари"
+
+msgid "Subscribed calendars"
+msgstr "Подписные календари"
+
+msgid "Add a calendar"
+msgstr "Добавить календарь"
+
+msgid "No tasks"
+msgstr "Нет задач"
+
+msgid "This mailbox is on this device only"
+msgstr "Этот почтовый ящик хранится только на этом устройстве"
+
+msgid "Your mail stays yours"
+msgstr "Ваша почта остаётся вашей"
