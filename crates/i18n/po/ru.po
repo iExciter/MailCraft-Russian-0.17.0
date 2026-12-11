@@ -972,3 +972,335 @@ msgstr "Всё, что можно сделать в интерфейсе, дос
 
 msgid "Nothing to do here."
 msgstr "Здесь пока нет задач."
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Rules"
+msgstr "Правила"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Add Sender"
+msgstr "Добавить отправителя"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Show Progress"
+msgstr "Показать ход выполнения"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Cancel All"
+msgstr "Отменить всё"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Account Settings"
+msgstr "Параметры учётной записи"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Work Offline"
+msgstr "Работать автономно"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "New Folder"
+msgstr "Создать папку"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Rename Folder"
+msgstr "Переименовать папку"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Move Folder"
+msgstr "Переместить папку"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Delete Folder"
+msgstr "Удалить папку"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Mark All as Read"
+msgstr "Отметить все как прочитанные"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Run Rules Now"
+msgstr "Применить правила"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Senders"
+msgstr "Отправители"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Empty Folder"
+msgstr "Очистить папку"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Remove Imported Duplicates"
+msgstr "Удалить импортированные дубликаты"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Folder Properties"
+msgstr "Свойства папки"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Change View"
+msgstr "Изменить представление"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Folder Pane"
+msgstr "Область папок"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Reading Pane"
+msgstr "Область чтения"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Navigation Bar"
+msgstr "Панель навигации"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Gmail Categories"
+msgstr "Категории Gmail"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Show as Conversations"
+msgstr "Показывать как цепочки писем"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Message Preview"
+msgstr "Предварительный просмотр письма"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Arrange By"
+msgstr "Упорядочить"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Reverse Sort"
+msgstr "Обратный порядок сортировки"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Theme"
+msgstr "Тема"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Show Training"
+msgstr "Обучение"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Get Support"
+msgstr "Получить поддержку"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Feedback"
+msgstr "Оставить отзыв"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "What's New"
+msgstr "Что нового"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Copy Diagnostics"
+msgstr "Скопировать диагностические данные"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Report a Problem"
+msgstr "Сообщить о проблеме"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Time Scale"
+msgstr "Масштаб времени"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Overlay"
+msgstr "Наложение"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Side-by-Side"
+msgstr "Рядом"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Accounts"
+msgstr "Учётные записи"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Remove"
+msgstr "Удалить"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Mail to keep offline:"
+msgstr "Хранить почту на этом компьютере:"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Calendars on the web (an .ics address) kept up to date here, read-only. Calendar › Open Calendar › From Internet… subscribes to one."
+msgstr "Интернет-календари (адреса .ics) отображаются здесь в актуальном состоянии и доступны только для чтения. Чтобы подписаться, выберите «Календарь» → «Открыть календарь» → «Из Интернета…»."
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Keep a calendar from the web up to date here: its address ends in .ics or starts with webcal://"
+msgstr "Добавьте интернет-календарь, чтобы он обновлялся здесь автоматически. Его адрес должен оканчиваться на .ics или начинаться с webcal://"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Rules and Categories"
+msgstr "Правила и категории"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Manage Rules"
+msgstr "Управление правилами"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "What happens to mail as it arrives"
+msgstr "Что делать с письмами при их получении"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Categories"
+msgstr "Категории"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Names and colours for sorting mail, events, people and tasks"
+msgstr "Названия и цвета для сортировки писем, событий, контактов и задач"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Data on this computer"
+msgstr "Данные на этом компьютере"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Take everything MailCraft keeps here with you when you are done: for a shared or work computer, or before deleting a portable copy."
+msgstr "Заберите все данные, которые MailCraft хранит на этом компьютере. Это полезно перед передачей рабочего или общего компьютера другому человеку либо перед удалением переносной версии программы."
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Open MailCraft's data folder"
+msgstr "Открыть папку данных MailCraft"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Remove MailCraft's data from this computer…"
+msgstr "Удалить данные MailCraft с этого компьютера…"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "The mail, contacts, calendar, tasks and notes of a .pst file, onto this computer"
+msgstr "Импортировать на этот компьютер письма, контакты, календарь, задачи и заметки из файла .pst"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Print"
+msgstr "Печать"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "The selected messages, on a printer"
+msgstr "Распечатать выбранные письма"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Start over"
+msgstr "Начать заново"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Spelling language"
+msgstr "Язык проверки правописания"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Ignore words in UPPERCASE"
+msgstr "Не проверять слова, написанные ЗАГЛАВНЫМИ БУКВАМИ"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Ignore words that contain numbers"
+msgstr "Не проверять слова, содержащие цифры"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Custom dictionary"
+msgstr "Пользовательский словарь"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Words, separated by commas or spaces"
+msgstr "Слова через запятую или пробел"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Add"
+msgstr "Добавить"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Desktop alerts"
+msgstr "Уведомления на рабочем столе"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Show a desktop alert when new mail arrives"
+msgstr "Показывать уведомление на рабочем столе при получении нового письма"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Show a desktop alert for reminders"
+msgstr "Показывать уведомления на рабочем столе о напоминаниях"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Pictures in mail"
+msgstr "Изображения в письмах"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Download pictures in mail automatically"
+msgstr "Автоматически загружать изображения в письмах"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Download pictures in mail from people in my contacts"
+msgstr "Загружать изображения в письмах от отправителей из моих контактов"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Keep downloaded pictures on this computer"
+msgstr "Хранить загруженные изображения на этом компьютере"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Digital signatures and encryption"
+msgstr "Цифровые подписи и шифрование"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Import a Public key…"
+msgstr "Импортировать открытый ключ…"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "New"
+msgstr "Создать"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Made by its contributors:"
+msgstr "Создано участниками проекта:"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Search commands"
+msgstr "Поиск команд"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Mark Complete"
+msgstr "Отметить как выполненную"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Edit Task"
+msgstr "Изменить задачу"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Follow Up"
+msgstr "К исполнению"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "High Importance"
+msgstr "Высокая важность"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Low Importance"
+msgstr "Низкая важность"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Active"
+msgstr "Активные"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Overdue"
+msgstr "Просроченные"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Completed"
+msgstr "Выполненные"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "All"
+msgstr "Все"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "To-Do List"
+msgstr "Список дел"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Send Status Report"
+msgstr "Отправить отчёт о состоянии"
+
+#. Russian localization — reviewed from Windows UI screenshots
+msgid "Filter"
+msgstr "Фильтр"
