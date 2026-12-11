@@ -117,11 +117,13 @@ Replace-Once 'crates/i18n/src/lib.rs' @'
 '@
 
 Replace-Once 'crates/i18n/src/plural.rs' @'
-    Romanian,
+    /// Three forms (`plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)`): Polish.
+    /// One for 1; another for counts ending 2 to 4 except 12 to 14 (2, 22, 104); the third for the rest.
     Polish,
 '@ @'
-    Romanian,
-    /// Russian: one for 1, few for 2–4 except 12–14, many for the rest.
+    /// Three forms (`plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)`): Polish.
+    /// One for 1; another for counts ending 2 to 4 except 12 to 14 (2, 22, 104); the third for the rest.
+    /// Three forms for Russian: 1; 2–4 except 12–14; all other counts.
     Russian,
     Polish,
 '@
