@@ -168,7 +168,7 @@ Replace-Once 'crates/ui-egui/src/dates.rs' @'
 '@
 
 Replace-Once 'crates/ui-egui/src/lib.rs' @'
-    /// Interface language: auto or a language code.
+    /// Interface language: `auto` or a language code.
     pub language: String,
 '@ @'
     /// Interface language: auto or a language code.
