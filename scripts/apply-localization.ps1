@@ -204,6 +204,16 @@ Replace-Once 'crates/ui-egui/src/dates.rs' @'
         Lang::Hungarian => &Lang::Hungarian,
 '@
 
+# Credit the independent Russian localization team on About > About.
+Replace-Once 'crates/ui-egui/src/dialogs.rs' @'
+                    ui.label(egui::RichText::new(tl!("Made by UCS Labs")).color(t.text_dim));
+                });
+'@ @'
+                    ui.label(egui::RichText::new(tl!("Made by UCS Labs")).color(t.text_dim));
+                });
+                ui.label(tl!("Russian localization: Konstantin Yankovoy (iExciter) and ChatGPT."));
+'@
+
 Replace-Once 'crates/ui-egui/src/lib.rs' @'
     /// Interface language: `auto` or a language code.
     pub language: String,
