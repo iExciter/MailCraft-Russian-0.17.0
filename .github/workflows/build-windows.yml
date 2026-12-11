@@ -40,11 +40,6 @@ jobs:
         shell: pwsh
         run: ./scripts/apply-localization.ps1 -UpstreamRoot "${{ github.workspace }}\upstream" -OverlayRoot "${{ github.workspace }}"
 
-      - name: Regenerate Windows, Linux and macOS icons in the Vice City palette
-        working-directory: upstream
-        shell: pwsh
-        run: cargo run --locked -p xtask -- icon
-
       - name: Install pinned Rust toolchain
         uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # pinned toolchain action
         with:
