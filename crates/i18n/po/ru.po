@@ -1,17 +1,7 @@
-# Russian localization for MailCraft 0.18.0. Untranslated strings fall back to English.
-msgid ""
-msgstr ""
-"Project-Id-Version: MailCraft 0.18.0\\n"
-"Language: ru\\n"
-"MIME-Version: 1.0\\n"
-"Content-Type: text/plain; charset=UTF-8\\n"
-"Content-Transfer-Encoding: 8bit\\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\\n"
-
 # The English text of MailCraft's interface, gathered by `cargo xtask i18n` (never edit it by
 # hand). A language's catalogue is `<code>.po` beside it, kept up to date by the same command.
 msgid ""
-msgstr "Project-Id-Version: MailCraft 0.17.1\nLanguage: ru\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+msgstr "Project-Id-Version: MailCraft 0.18.0\nLanguage: ru\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 
 #. why a mail server couldn't be used
 #: crates/proto/src/smtp.rs
