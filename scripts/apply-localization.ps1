@@ -209,7 +209,7 @@ Replace-Once 'crates/ui-egui/src/dialogs.rs' @'
 '@ @'
                     ui.label(egui::RichText::new(tl!("Made by UCS Labs")).color(t.text_dim));
                 });
-                ui.label(tl!("Russian localization: Konstantin Yankovoy (iExciter) and ChatGPT."));
+                ui.label("Русский перевод: iExciter.");
 '@
 
 Replace-Once 'crates/ui-egui/src/lib.rs' @'
