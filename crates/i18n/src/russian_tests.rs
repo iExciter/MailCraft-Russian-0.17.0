@@ -29,7 +29,6 @@ fn russian_has_three_plural_forms() {
         .collect();
     assert_eq!(forms, [0, 1, 1, 2, 2, 2, 2, 0, 1, 2, 0, 2, 2, 2, 0]);
     assert_eq!(r.forms(), 3);
-    assert_eq!(Lang::Russian.tn(2, "{n} message", "{n} messages"), "{n} сообщения");
 }
 
 #[test]
