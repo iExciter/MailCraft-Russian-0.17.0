@@ -26652,3 +26652,8 @@ msgstr ""
 #: crates/ui-egui/src/credits.rs
 msgid "−Lines"
 msgstr ""
+
+# Standard folder name.
+msgctxt "folder"
+msgid "Sent Items"
+msgstr "Отправленные"
