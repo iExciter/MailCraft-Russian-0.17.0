@@ -17,7 +17,7 @@ function Replace-Once([string]$RelativePath, [string]$Old, [string]$New) {
 }
 
 $manifest = [System.IO.File]::ReadAllText((Join-Path $UpstreamRoot 'Cargo.toml'))
-if ($manifest -notmatch 'version\s*=\s*"0\.17\.1"') { throw 'Upstream source is not MailCraft 0.18.0' }
+if ($manifest -notmatch 'version\s*=\s*"0\.18\.0"') { throw 'Expected upstream MailCraft 0.18.0' }
 
 Replace-Once 'crates/i18n/src/lib.rs' @'
 #[cfg(test)]
